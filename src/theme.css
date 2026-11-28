@@ -1,0 +1,22 @@
+/*
+  Light MineLink theme. Apps import this after Tailwind so the tokens exist.
+  Teal and orange follow the official logo. Text and button shades are
+  darkened just enough for WCAG AA on the warm paper background.
+*/
+@theme inline {
+  --font-sans: var(--font-sans-app), "Inter", "Segoe UI", sans-serif;
+  --font-serif: var(--font-display-app), "Plus Jakarta Sans", "Inter", sans-serif;
+  --color-paper: #f7f4ef;
+  --color-ink: #1c1916;
+  --color-muted: #4a453f;
+  --color-card: #ffffff;
+  --color-line: #6f685f;
+  --color-laterite: #00748f;
+  --color-canopy: #00748f;
+  --color-canopy-dark: #005a70;
+  --color-brass: #9a5200;
+  --color-brass-soft: #fff1e0;
+  --color-orange: #f58300;
+  --color-danger: #9b1c1c;
+  --color-ok: #0e7a3a;
+}
