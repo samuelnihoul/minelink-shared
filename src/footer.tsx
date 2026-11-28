@@ -1,4 +1,5 @@
 import { APPS, appHref } from "./apps.js";
+import { Mark } from "./mark.js";
 
 export function AppFooter({
   env,
@@ -10,6 +11,11 @@ export function AppFooter({
   const legal = (legalOrigin ?? appHref("landing", env) ?? "").replace(/\/$/, "");
   return (
     <footer className="mt-16 border-t border-line bg-card">
+      <div className="mx-auto max-w-6xl px-4 pt-8">
+        <a href={appHref("landing", env) || "/"} className="inline-flex items-center">
+          <Mark alt="MineLink" className="h-8 w-auto" />
+        </a>
+      </div>
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-8 md:grid-cols-2">
         <div>
           <p className="text-sm font-semibold text-brass">Applications</p>

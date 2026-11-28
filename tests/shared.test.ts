@@ -56,11 +56,15 @@ describe("mot de passe", () => {
 describe("navigation", () => {
   it("affiche le sélecteur des cinq apps et le footer", () => {
     const header = renderToStaticMarkup(createElement(AppHeader, { current: "annuaire", accountHref: "https://minelinkgn.com/connexion", env }));
+    expect(header).toContain('alt="MineLink"');
+    expect(header).toContain("data:image/webp;base64,");
     expect(header).toContain("Annuaire");
     expect(header).toContain("Emploi (bientôt)");
     expect(header).toContain("https://appels.minelinkgn.com");
     expect(header).toContain('aria-current="page"');
     const footer = renderToStaticMarkup(createElement(AppFooter, { env }));
+    expect(footer).toContain('alt="MineLink"');
+    expect(footer).toContain("data:image/webp;base64,");
     expect(footer).toContain("Emploi — bientôt disponible");
     expect(footer).toContain("https://minelinkgn.com/legal/confidentialite");
   });
