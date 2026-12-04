@@ -62,6 +62,8 @@ describe("navigation", () => {
     expect(header).toContain("Emploi (bientôt)");
     expect(header).toContain("https://appels.minelinkgn.com");
     expect(header).toContain('aria-current="page"');
+    expect(header).not.toContain('class="h-1');
+    expect(header).not.toContain("bg-gradient-to-r");
     const footer = renderToStaticMarkup(createElement(AppFooter, { env }));
     expect(footer).toContain('alt="MineLink"');
     expect(footer).toContain("data:image/webp;base64,");

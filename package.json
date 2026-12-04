@@ -1,6 +1,6 @@
 {
   "name": "@minelink/shared",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "type": "module",
   "description": "Thème, navigation, session et schéma Prisma partagés par les apps MineLink.",

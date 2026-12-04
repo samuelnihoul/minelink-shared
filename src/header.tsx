@@ -14,7 +14,6 @@ export function AppHeader({
 }) {
   return (
     <header className="border-b border-line bg-paper">
-      <div className="h-1 bg-gradient-to-r from-laterite via-orange to-canopy" aria-hidden="true" />
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4">
         <a href={appHref("landing", env) || "/"} className="inline-flex items-center">
           <Mark alt="MineLink" className="h-9 w-auto sm:h-11" />
